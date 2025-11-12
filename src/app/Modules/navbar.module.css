@@ -1,0 +1,96 @@
+.navbar {
+  background: lightgray;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  margin: 20px auto;
+  width: 85%;
+  height: 10vh; /* ✅ Fixed navbar height to 10% of viewport */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center; /* ✅ Vertically center content */
+}
+
+/* Mega dropdown */
+.mega-dropdown {
+  width: 700px;
+  left: 0 !important;
+  top: 100%;
+  border-radius: 10px;
+  background-color: #fff;
+  border: 1px solid #eee;
+}
+
+/* Dropdown items */
+.mega-dropdown .dropdown-item {
+  padding: 6px 12px;
+  transition: background-color 0.2s ease;
+}
+
+.mega-dropdown .dropdown-item:hover {
+  background-color: #f5f5f5;
+}
+
+/* Nav links */
+.nav-link {
+  color: #00332d !important;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: cadetblue !important;
+}
+
+/* Button */
+.btn {
+  background-color: cadetblue !important;
+  color: rgb(45, 54, 55) !important;
+  border: none !important;
+}
+
+.btn:hover {
+  background-color: rgb(45, 54, 55) !important;
+  color: white !important;
+}
+
+/* -----------------
+   Responsive Styling
+------------------ */
+@media (max-width: 991px) {
+  .navbar {
+    width: 95%;
+    padding: 0.6rem 1rem;
+    border-radius: 20px;
+    height: auto; 
+  }
+
+  .navbar-collapse {
+    background: white;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+
+  .nav-link {
+    display: block;
+    padding: 0.75rem 0;
+  }
+
+  .mega-dropdown {
+    width: 100% !important;
+    position: static !important;
+    box-shadow: none !important;
+  }
+
+  .mega-dropdown .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .btn {
+    display: block;
+    width: 100%;
+  }
+}

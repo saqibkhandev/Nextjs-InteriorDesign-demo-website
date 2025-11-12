@@ -1,0 +1,19 @@
+.container {
+  background: url("https://img.lovepik.com/bg/20240512/Spacious-Interior-Decor-with-a-Classic-Wall-and-Gray-Chair_11861053_wh860.jpg!/fw/860") no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+}
+
+.container h1 {
+  font-size: 61px;
+  color: rgb(45, 54, 55);
+}
+
+.link {
+  font-size: 16px;
+  color: rgb(45, 54, 55);
+}
+
+.container span{
+  font-size: 16px;
+}

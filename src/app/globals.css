@@ -1,0 +1,82 @@
+/* Mega Dropdown Styling
+Navbar Dropdown
+.mega-dropdown {
+  width: 700px;        
+  left: 30 !important; 
+  top: 100%;           
+  border-radius: 10px;
+}
+.mega-dropdown .dropdown-item {
+  padding: 6px 12px;
+}
+
+.mega-dropdown .dropdown-item {
+  padding: 6px 12px;
+}
+
+Navbar
+.navbar {
+  z-index: 1000; 
+  background-color: rgb(247, 247, 247);
+  
+  
+} */
+
+/* .hero-section {
+  background: url('https://nextspace-astro.vercel.app/images/banner.png') no-repeat center center/cover;
+  height: 100vh; 
+  position: relative;
+} */
+
+
+
+.carousel-container {
+  width: 100%;
+  overflow: hidden;
+  background: #fff; /* optional */
+  padding: 20px 0;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px; /* space between images */
+  width: max-content;
+  animation: slide 20s linear infinite; /* speed of slider */
+}
+
+.carousel-track img {
+  width: 300px;   /* adjust size */
+  height: 200px;  /* adjust size */
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* animation keyframes */
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause animation on hover */
+.carousel-container:hover .carousel-track {
+  animation-play-state: paused;
+}
+
+/* Fotter  */
+
+
+.link-hover {
+  text-decoration: none !important;
+  color: #212529; /* Bootstrap dark */
+  transition: color 0.3s ease-in-out;
+}
+
+.link-hover:hover {
+  color: #198754 !important; /* Bootstrap green */
+}

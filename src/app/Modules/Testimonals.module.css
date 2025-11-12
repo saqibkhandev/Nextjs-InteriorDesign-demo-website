@@ -1,0 +1,32 @@
+.reviews{
+    background-color:darkslategray;
+    color: white;
+}
+
+.h1{
+font-size: 16px;
+margin-top: 15px;
+}
+
+.h2{
+font-size: 40px;
+margin-top: 15px;
+}
+
+.h6{
+font-size: 21px;
+}
+
+.p{
+font-size: 16px;
+margin-top: 55px;
+}
+
+.small{
+    font-size: 16px;
+}
+
+.carouselItem {
+  min-height: 250px;           /* ensures equal height */
+
+}

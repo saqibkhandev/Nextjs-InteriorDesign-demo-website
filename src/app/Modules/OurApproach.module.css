@@ -1,0 +1,22 @@
+.container { 
+  background-color: powderblue;
+}
+
+
+.container p {
+  font-size: 16px;
+  color: rgb(45, 54, 55);
+}
+
+
+.container h2 {
+  font-size: 48px;
+  color: rgb(45, 54, 55);
+}
+
+
+.container h6 {
+  font-size: 25px;
+ color: rgb(45, 54, 55);
+}
+
